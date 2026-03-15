@@ -1,0 +1,13 @@
+.gradle/
+build/
+
+!gradle/wrapper/gradle-wrapper.jar
+!gradle/wrapper/gradle-wrapper.properties
+
+*.class
+
+.vscode/*.log
+
+.DS_Store
+*.swp
+*.swo

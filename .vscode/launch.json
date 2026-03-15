@@ -1,0 +1,25 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Debug app: cern.exercise.Main",
+      "request": "launch",
+      "mainClass": "cern.exercise.Main",
+      "projectName": "app"
+    },
+    {
+      "type": "java",
+      "name": "Debug current Java file",
+      "request": "launch",
+      "mainClass": "${file}"
+    },
+    {
+      "type": "java",
+      "name": "Attach to Java process",
+      "request": "attach",
+      "hostName": "localhost",
+      "port": 5005
+    }
+  ]
+}
